@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Penguin support</title>
+<meta name="description" content="Help with Money Penguin.">
+<style>
+  :root { color-scheme: light; --ink: #1d1d1f; --quiet: #5f5f66; --line: #e5e5ea; --gold: #f2b632; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+  header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; padding-top: 24px; padding-bottom: 24px; }
+  header b { font-weight: 600; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  a { color: inherit; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  main { padding-top: 24px; padding-bottom: 56px; }
+  h1 { font-size: clamp(34px, 8vw, 54px); line-height: 1.08; letter-spacing: -.03em; font-weight: 600; margin: 0 0 16px; text-wrap: balance; }
+  h2 { font-size: 24px; line-height: 1.25; letter-spacing: -.01em; font-weight: 600; margin: 44px 0 8px; }
+  h2::before { content: ""; display: block; width: 32px; height: 4px; border-radius: 2px; background: var(--gold); margin-bottom: 14px; }
+  h3 { font-size: 18px; font-weight: 600; margin: 24px 0 0; }
+  p { margin: 0 0 14px; }
+  li { margin-bottom: 6px; }
+  .quiet { color: var(--quiet); }
+  .penguin { display: block; width: 150px; margin: 0 0 24px; }
+  .button { display: inline-block; background: var(--gold); padding: 13px 26px; border-radius: 99px; font-weight: 600; text-decoration: none; margin: 10px 0; }
+  .short { background: #fdf6e3; border-radius: 16px; padding: 18px 22px; }
+  .short p:last-child { margin: 0; }
+  footer { border-top: 1px solid var(--line); padding-top: 20px; padding-bottom: 48px; color: var(--quiet); font-size: 15px; }
+</style>
+</head>
+<body>
+<header><b>Money Penguin</b><nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<h1>Support</h1>
+<p>Need a hand? Write to gmichaelson@me.com. Tell us which device you have and what you see. A picture helps, but cover your account names and amounts first. Never send us a bank password. We will never ask for one.</p>
+
+<h2>Getting started</h2>
+<h3>Do I need an account?</h3>
+<p>No. Open the app, add an account such as Checking, and enter what is in it today.</p>
+<h3>Do I need to link a bank?</h3>
+<p>No. You can type everything in. Without a linked bank, the app counts each planned entry on its day. The past due list and the day by day check need Bank Sync.</p>
+<h3>What is the big number?</h3>
+<p>It is what will be left at the end of next month, once everything you planned has come and gone. It knows only what you planned or wrote down. Everyday spending counts once you enter it or your bank shows it.</p>
+<h3>How do I make something repeat?</h3>
+<p>Press and hold a transaction, or right click it on a Mac, and choose Mark recurring. For a new one, tap plus and choose how often under the amount.</p>
+<h3>How do I undo something?</h3>
+<p>Open History and choose undo beside the change. On a Mac you can also press Command Z. The one thing that cannot be undone is unlinking a bank. Transactions the bank sent are not undone either.</p>
+
+<h2>Your devices</h2>
+<h3>My checkbook is not on my other device.</h3>
+<p>Sign in to the same Apple Account on both, and check that iCloud is on. Then open Settings in the app. The iCloud section says what is wrong, and has a Sync now button.</p>
+<h3>Can I keep my own copy?</h3>
+<p>Yes. In Settings, under Keep a copy, export your transactions as a CSV file or everything as a JSON file.</p>
+
+<h2>Bank Sync</h2>
+<h3>What does it cost?</h3>
+<p>Bank Sync is $4.99 a month. It covers up to 2 banks in the United States. It renews until you cancel.</p>
+<h3>Is my bank password safe?</h3>
+<p>You type it into Plaid's page or your bank's own page. Money Penguin never receives it. The app can read transactions. It cannot move money.</p>
+<h3>My bank will not link on my iPhone or iPad.</h3>
+<p>Some banks sign in through their own website. For now, link those on a Mac. They then sync to your iPhone and iPad. For that, turn on iCloud Keychain on each device.</p>
+<h3>My bank stopped syncing.</h3>
+<p>Open Settings and choose Sign in again beside the bank. Do not link it a second time, because that makes a second copy of its accounts.</p>
+<h3>How do I cancel?</h3>
+<p>In the app, open Settings and choose Manage subscription. You can also do it in your App Store account settings. Your checkbook stays, and so does everything the bank already sent.</p>
+<h3>I paid, but it does not show.</h3>
+<p>In Settings, choose Bank Sync subscription, then Restore purchases.</p>
+<h3>There is a charge I do not know.</h3>
+<p>At month end, choose Not mine. The app puts a note on it. The app cannot dispute a charge, so call your bank or the number on your card.</p>
+
+<h2>Privacy</h2>
+<p>Read the <a href="privacy.html">privacy policy</a>. It also says how to delete everything.</p>
+</main>
+<footer>Money Penguin. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a> are Apple's standard license agreement. Contact: gmichaelson@me.com</footer>
+</body>
+</html>
